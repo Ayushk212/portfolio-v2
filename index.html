@@ -3438,51 +3438,90 @@
       }
     }
 
-    /* Center "CLICK ME / EXPLORE" affordance badge on skill cards */
+    /* Systemic Subtle Affordances for Chapter 02 Category Cards */
+    .card {
+      position: relative;
+      cursor: pointer !important;
+    }
     .card-fr {
       position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(223, 231, 224, 0.14);
+      transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease, box-shadow 0.35s ease;
     }
-    .card-center-cta {
+    .card:hover .card-fr {
+      transform: scale(1.04);
+      border-color: rgba(224, 35, 28, 0.65);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.65), 0 0 25px rgba(224, 35, 28, 0.35);
+    }
+
+    /* 1. Persistent Top-Right Arrow Indicator */
+    .card-ar {
       position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
+      top: 14px;
+      right: 14px;
       z-index: 6;
-      pointer-events: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(5, 8, 12, 0.55);
+      border: 1px solid rgba(223, 231, 224, 0.22);
       display: flex;
       align-items: center;
-      gap: 6px;
-      padding: 9px 18px;
-      background: rgba(8, 12, 18, 0.76);
-      backdrop-filter: blur(14px) saturate(1.4);
-      -webkit-backdrop-filter: blur(14px) saturate(1.4);
-      border: 1px solid rgba(224, 35, 28, 0.55);
-      border-radius: 100px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7), 0 0 16px rgba(224, 35, 28, 0.3);
-      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      justify-content: center;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      opacity: 0.7;
+      transition: opacity 0.3s ease, transform 0.3s ease, background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
     }
-    .card-center-cta span {
-      font-size: 11px;
+    .card-ar svg {
+      width: 12px;
+      height: 12px;
+      stroke: #dfe7e0;
+      transition: stroke 0.3s ease, transform 0.3s ease;
+    }
+    .card:hover .card-ar {
+      opacity: 1;
+      background: rgba(224, 35, 28, 0.88);
+      border-color: rgba(255, 255, 255, 0.7);
+      box-shadow: 0 0 16px rgba(224, 35, 28, 0.55);
+      transform: scale(1.08);
+    }
+    .card:hover .card-ar svg {
+      stroke: #ffffff;
+      transform: translate(1.5px, -1.5px);
+    }
+
+    /* 5. Subtle Bottom Hover Label with Scrim */
+    .card-explore-scrim {
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 64px;
+      background: linear-gradient(to top, rgba(5, 8, 12, 0.88) 0%, transparent 100%);
+      z-index: 5;
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+      padding: 14px 16px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s ease;
+    }
+    .card-explore-text {
+      font-size: 10.5px;
       font-weight: 600;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
       color: #ffffff;
-      white-space: nowrap;
+      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.8);
+      transition: color 0.3s ease, transform 0.3s ease;
     }
-    .card-center-cta svg {
-      width: 10px;
-      height: 10px;
-      stroke: #ffffff;
-      transition: transform 0.3s ease;
+    .card:hover .card-explore-scrim {
+      opacity: 1;
     }
-    .card:hover .card-center-cta {
-      background: rgba(224, 35, 28, 0.92);
-      border-color: rgba(255, 255, 255, 0.85);
-      transform: translate(-50%, -50%) scale(1.08);
-      box-shadow: 0 8px 30px rgba(224, 35, 28, 0.65), 0 0 24px rgba(255, 255, 255, 0.35);
-    }
-    .card:hover .card-center-cta svg {
-      transform: translate(2px, -2px);
+    .card:hover .card-explore-text {
+      color: #ff5c4d;
+      transform: translateX(-2px);
     }
   </style>
 </head>
@@ -3672,11 +3711,8 @@
               </svg></span>
             <i class="glow"
               style="--gx:80.2%; --gy:23.9%; --gr:22%; --gt:6.1s; --gt2:9.7s; --gc1:rgba(255,142,108,.50); --gc2:rgba(212,56,38,.24)"></i>
-            <div class="card-center-cta">
-              <span>CLICK ME TO EXPLORE</span>
-              <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6"/></svg>
-            </div>
             <div class="card-lab"><b>Full Stack</b><span class="jp">開発</span></div>
+            <div class="card-explore-scrim"><span class="card-explore-text">EXPLORE ↗</span></div>
           </div>
           <div class="card-meta"><span>React, TypeScript, Node, FastAPI, SQL</span><span>01 / 03</span></div>
         </a>
@@ -3688,11 +3724,8 @@
               </svg></span>
             <i class="glow glow--flame"
               style="--gx:70.5%; --gy:47.2%; --gr:14%; --gt:3.7s; --gt2:5.3s; --gc1:rgba(255,198,124,.62); --gc2:rgba(226,118,40,.30)"></i>
-            <div class="card-center-cta">
-              <span>CLICK ME TO EXPLORE</span>
-              <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6"/></svg>
-            </div>
             <div class="card-lab"><b>AI &amp; Core CS</b><span class="jp">基盤</span></div>
+            <div class="card-explore-scrim"><span class="card-explore-text">EXPLORE ↗</span></div>
           </div>
           <div class="card-meta"><span>RAG, LLMs, C++, DSA, OS, Networks</span><span>02 / 03</span></div>
         </a>
@@ -3704,11 +3737,8 @@
               </svg></span>
             <i class="glow"
               style="--gx:48.0%; --gy:16.8%; --gr:20%; --gt:7.3s; --gt2:11.2s; --gc1:rgba(255,138,104,.52); --gc2:rgba(208,54,36,.24)"></i>
-            <div class="card-center-cta">
-              <span>CLICK ME TO EXPLORE</span>
-              <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6"/></svg>
-            </div>
             <div class="card-lab"><b>Graphics &amp; Cloud</b><span class="jp">応用</span></div>
+            <div class="card-explore-scrim"><span class="card-explore-text">EXPLORE ↗</span></div>
           </div>
           <div class="card-meta"><span>Three.js, WebGL, Docker, Linux, CI/CD</span><span>03 / 03</span></div>
         </a>
