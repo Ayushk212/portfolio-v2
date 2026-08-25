@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kage — Where stillness reveals the unseen</title>
-<meta name="description" content="A five-chapter night walk through a Kyoto mountain temple. Charred cypress, lantern light and a vermilion moon, rendered live in WebGL.">
+<title>Ayush Kumar — Computer Science Student &amp; Developer</title>
+<meta name="description" content="Portfolio of Ayush Kumar — Computer Science student and software developer specializing in full-stack engineering, systems architecture, and interactive web experiences.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2305070a'/%3E%3Ccircle cx='16' cy='17' r='8' fill='%23e0231c'/%3E%3Crect x='4' y='8' width='24' height='2.6' fill='%23dfe7e0'/%3E%3Crect x='7' y='13' width='18' height='2' fill='%23dfe7e0'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="secret-pathways-assets/fonts.css">
 <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
@@ -103,7 +103,7 @@ h1,h2,h3{ font-weight:400; margin:0; letter-spacing:-.005em; }
 .pre-in{ width:min(420px,74vw); text-align:center; }
 .pre-mark{ margin:0 auto 26px; width:44px; height:44px; opacity:.9; }
 .pre-mark svg{ width:100%; height:100%; display:block; }
-.pre-jp{ font-size:12px; letter-spacing:.5em; color:var(--bone-dim); margin-bottom:20px; }
+.pre-name{ font-size:13px; font-weight:500; letter-spacing:.42em; text-transform:uppercase; color:var(--bone); margin-bottom:20px; }
 .pre-bar{ position:relative; height:1px; background:rgba(223,231,224,.14); overflow:hidden; }
 .pre-bar i{ position:absolute; inset:0 100% 0 0; background:var(--bone); transition:right .35s linear; }
 .pre-meta{ display:flex; justify-content:space-between; margin-top:12px;
@@ -414,7 +414,370 @@ h1,h2,h3{ font-weight:400; margin:0; letter-spacing:-.005em; }
   transform:scaleX(0); transform-origin:left; transition:transform .7s var(--ease-out); }
 .les:hover .bar{ transform:scaleX(1); }
 
-/* — chapter IV: eternity */
+.les-foot{
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  width:100%; margin-top:auto; padding-top:14px;
+  border-top:1px solid var(--line-soft);
+}
+.les-foot .t{
+  margin-top:0 !important; font-size:11px; letter-spacing:.14em; color:#8b958f;
+  text-transform:uppercase;
+}
+.les-live-btn{
+  display:inline-flex; align-items:center; gap:6px;
+  padding:5px 12px; border-radius:100px;
+  background:rgba(224,35,28,.10); border:1px solid rgba(224,35,28,.35);
+  font-size:10px; font-weight:500; letter-spacing:.16em; text-transform:uppercase;
+  color:var(--bone); text-decoration:none; flex:0 0 auto;
+  transition:all .35s var(--ease);
+}
+.les-live-btn svg{ width:10px; height:10px; transition:transform .3s var(--ease-out); stroke:var(--ember); }
+.les-live-btn:hover{
+  background:var(--vermilion); border-color:var(--vermilion); color:#fff;
+  box-shadow:0 0 16px rgba(224,35,28,.4);
+  transform:translate3d(0,-1px,0);
+}
+.les-live-btn:hover svg{ stroke:#fff; transform:translate3d(2px,-2px,0); }
+
+.les-tags{ display:flex; flex-wrap:wrap; gap:6px; width:100%; }
+.les-tag-btn{
+  display:inline-flex; align-items:center; gap:5px;
+  padding:5px 10px; border-radius:4px;
+  background:rgba(223,231,224,.04); border:1px solid var(--line);
+  font-size:10px; letter-spacing:.06em; text-transform:none;
+  color:var(--bone-dim); text-decoration:none;
+  transition:all .25s var(--ease);
+}
+.les-tag-btn svg{ stroke:var(--ember); transition:transform .25s; }
+.les-tag-btn:hover{
+  background:rgba(224,35,28,.14); border-color:rgba(224,35,28,.4);
+  color:var(--bone); transform:translate3d(0,-1px,0);
+}
+.les-tag-btn:hover svg{ stroke:#fff; transform:translate3d(1px,-1px,0); }
+
+/* — chapter IV: structured 3-part experience & milestones (bento + role strip + timeline) */
+.exp-section{
+  position:relative;
+  padding:clamp(80px, 12vh, 160px) var(--pad) clamp(60px, 10vh, 130px);
+  min-height:100svh;
+}
+.exp-section::before{
+  background:radial-gradient(90% 70% at 50% 50%, rgba(4,7,10,.82), rgba(4,7,10,.65) 50%, rgba(4,7,10,0));
+}
+
+.exp-main-head{
+  margin-bottom:clamp(40px, 6vh, 68px);
+  max-width:860px;
+}
+.exp-main-head h2{ font-size:clamp(28px, 3.8vw, 54px); margin-bottom:12px; }
+.exp-main-head p{ color:#b4bfb7; font-size:clamp(14px, 1.1vw, 17px); line-height:1.7; margin:0; }
+
+/* Subsection Divider & Header */
+.exp-sub-section{
+  margin-bottom:clamp(50px, 8vh, 80px);
+  position:relative;
+}
+.exp-sub-section:last-child{ margin-bottom:0; }
+
+.sub-sec-head{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  margin-bottom:clamp(24px, 3.5vh, 36px);
+}
+.sub-sec-head .sub-num{
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--vermilion);
+  background:rgba(224,35,28,.1);
+  padding:4px 10px;
+  border-radius:4px;
+  border:1px solid rgba(224,35,28,.25);
+}
+.sub-sec-head h3{
+  font-size:clamp(20px, 2.2vw, 30px);
+  color:var(--bone);
+  font-weight:400;
+  letter-spacing:-.01em;
+  margin:0;
+}
+.sub-sec-head .sub-rule{
+  flex:1;
+  height:1px;
+  background:linear-gradient(90deg, var(--line), transparent);
+}
+.sub-sec-head .sub-jp{
+  font-family:var(--ff-serif);
+  font-size:13px;
+  color:var(--vermilion);
+  opacity:.7;
+  letter-spacing:.15em;
+}
+
+/* ========================================================================= 1. Bento Trophy-Wall Grid (Achievements) */
+.bento-grid{
+  display:grid;
+  grid-template-columns:repeat(6, 1fr);
+  gap:16px;
+}
+.bento-card{
+  background:rgba(5, 8, 12, 0.58);
+  backdrop-filter:blur(20px) saturate(1.3);
+  -webkit-backdrop-filter:blur(20px) saturate(1.3);
+  border:1px solid rgba(223, 231, 224, 0.12);
+  border-radius:8px;
+  padding:clamp(20px, 2.4vw, 28px);
+  box-shadow:0 20px 60px -15px rgba(0,0,0,.75);
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:16px;
+  transition:transform .4s var(--ease-out), border-color .4s, box-shadow .4s;
+}
+.bento-card::before{
+  content:''; position:absolute; top:0; left:0; right:0; height:2px;
+  background:linear-gradient(90deg, transparent, var(--vermilion), transparent);
+  opacity:.6; transition:opacity .35s;
+}
+.bento-card:hover{
+  transform:translate3d(0, -3px, 0);
+  border-color:rgba(224,35,28,.4);
+  box-shadow:0 24px 70px -15px rgba(0,0,0,.85), 0 0 35px -8px rgba(224,35,28,.22);
+}
+.bento-card:hover::before{ opacity:1; }
+
+.bento-span-4{ grid-column:span 4; }
+.bento-span-3{ grid-column:span 3; }
+.bento-span-2{ grid-column:span 2; }
+
+.bento-top{ display:flex; justify-content:space-between; align-items:flex-start; gap:12px; }
+.bento-badge{
+  font-size:10px; font-weight:500; letter-spacing:.18em; text-transform:uppercase; color:var(--vermilion);
+  background:rgba(224,35,28,.1); padding:3px 8px; border-radius:3px; border:1px solid rgba(224,35,28,.2);
+}
+.bento-metric{
+  font-size:clamp(24px, 2.6vw, 36px); font-weight:300; letter-spacing:-.02em; color:var(--bone); line-height:1;
+}
+.bento-card:hover .bento-metric{ color:var(--ember); }
+
+.bento-content h4{
+  font-size:clamp(15px, 1.3vw, 18px); font-weight:500; color:var(--bone); margin:0 0 6px; line-height:1.35;
+}
+.bento-inst{ font-size:12.5px; color:var(--muted); margin-bottom:8px; }
+.bento-content p{ font-size:13px; line-height:1.6; color:#a4b0a8; margin:0; }
+
+.bento-tags{ display:flex; flex-wrap:wrap; gap:6px; margin-top:auto; padding-top:10px; }
+.bento-tags span{
+  font-size:10px; letter-spacing:.05em; padding:3px 8px; border-radius:3px;
+  background:rgba(223,231,224,.05); border:1px solid rgba(223,231,224,.1); color:var(--bone-dim);
+}
+
+/* ========================================================================= 2. Horizontal Role Strip (Positions of Responsibility) */
+.por-strip{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:16px;
+}
+.por-strip-card{
+  background:rgba(5, 8, 12, 0.58);
+  backdrop-filter:blur(20px) saturate(1.3);
+  -webkit-backdrop-filter:blur(20px) saturate(1.3);
+  border:1px solid rgba(223, 231, 224, 0.12);
+  border-radius:8px;
+  padding:clamp(20px, 2.2vw, 26px);
+  box-shadow:0 20px 60px -15px rgba(0,0,0,.75);
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  transition:all .35s var(--ease);
+}
+.por-strip-card::before{
+  content:''; position:absolute; top:0; left:0; right:0; height:2px;
+  background:linear-gradient(90deg, transparent, var(--vermilion), transparent);
+  opacity:.6; transition:opacity .35s;
+}
+.por-strip-card:hover{
+  transform:translate3d(0, -3px, 0);
+  border-color:rgba(224,35,28,.4);
+  box-shadow:0 24px 70px -15px rgba(0,0,0,.85), 0 0 35px -8px rgba(224,35,28,.2);
+}
+.por-strip-card:hover::before{ opacity:1; }
+
+.por-header{ display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.por-icon-wrap{
+  width:38px; height:38px; border-radius:6px;
+  background:rgba(224,35,28,.12); border:1px solid rgba(224,35,28,.28);
+  display:grid; place-items:center; color:var(--vermilion); flex:0 0 auto;
+}
+.por-icon-wrap svg{ width:18px; height:18px; }
+.por-tenure{
+  font-size:11px; font-weight:500; letter-spacing:.14em; text-transform:uppercase; color:var(--bone-dim);
+  font-variant-numeric:tabular-nums;
+}
+.por-strip-card h4{ font-size:15px; font-weight:500; color:var(--bone); margin:0 0 3px; }
+.por-org{ font-size:12.5px; color:var(--muted); margin-bottom:6px; }
+.por-strip-card p{ font-size:12.5px; line-height:1.55; color:#a4b0a8; margin:0; }
+.por-chip{
+  align-self:flex-start; margin-top:auto;
+  font-size:9.5px; font-weight:500; letter-spacing:.18em; text-transform:uppercase; color:var(--vermilion);
+  background:rgba(224,35,28,.08); padding:3px 8px; border-radius:3px; border:1px solid rgba(224,35,28,.2);
+}
+
+/* ========================================================================= 3. Vertical Spine Timeline (Experience & Education) */
+.exp-timeline-wrapper{
+  position:relative;
+  padding-left:36px;
+}
+.exp-timeline-wrapper::before{
+  content:'';
+  position:absolute;
+  left:11px;
+  top:24px;
+  bottom:36px;
+  width:2px;
+  background:linear-gradient(180deg, var(--vermilion), rgba(224,35,28,.35) 50%, rgba(224,35,28,.15) 90%, transparent);
+  border-radius:1px;
+}
+.exp-timeline-item{
+  position:relative;
+  margin-bottom:clamp(44px, 6.5vh, 68px);
+}
+.exp-timeline-item:last-child{ margin-bottom:0; }
+
+.exp-timeline-node{
+  position:absolute;
+  left:-36px;
+  top:26px;
+  transform:translate(-50%, 0);
+  width:24px;
+  height:24px;
+  border-radius:50%;
+  background:var(--ink);
+  border:2px solid var(--vermilion);
+  box-shadow:0 0 14px rgba(224,35,28,.6), inset 0 0 6px rgba(224,35,28,.4);
+  display:grid;
+  place-items:center;
+  z-index:2;
+  transition:all .35s var(--ease);
+}
+.exp-timeline-node i{
+  width:6px; height:6px; border-radius:50%; background:var(--ember);
+}
+.exp-timeline-item:hover .exp-timeline-node{
+  transform:translate(-50%, 0) scale(1.18);
+  border-color:var(--ember);
+  box-shadow:0 0 22px rgba(255,90,60,.8);
+}
+
+.exp-timeline-card{
+  background:rgba(5, 8, 12, 0.58);
+  backdrop-filter:blur(20px) saturate(1.3);
+  -webkit-backdrop-filter:blur(20px) saturate(1.3);
+  border:1px solid rgba(223, 231, 224, 0.12);
+  border-radius:8px;
+  padding:clamp(22px, 3vw, 36px);
+  box-shadow:0 24px 70px -15px rgba(0,0,0,.75);
+  position:relative;
+  overflow:hidden;
+  transition:transform .4s var(--ease-out), border-color .4s, box-shadow .4s;
+}
+.exp-timeline-card::before{
+  content:''; position:absolute; top:0; left:0; right:0; height:2px;
+  background:linear-gradient(90deg, transparent, var(--vermilion), transparent);
+  opacity:.6; transition:opacity .35s;
+}
+.exp-timeline-card:hover{
+  transform:translate3d(0, -3px, 0);
+  border-color:rgba(224,35,28,.4);
+  box-shadow:0 30px 85px -15px rgba(0,0,0,.85), 0 0 40px -10px rgba(224,35,28,.2);
+}
+.exp-timeline-card:hover::before{ opacity:1; }
+
+.timeline-card-header{
+  display:flex; justify-content:space-between; align-items:flex-start; gap:18px; flex-wrap:wrap;
+  padding-bottom:18px; margin-bottom:20px; border-bottom:1px solid var(--line-soft);
+}
+.timeline-role-meta{ display:flex; flex-direction:column; gap:4px; }
+.timeline-tag{
+  font-size:10px; font-weight:500; letter-spacing:.22em; text-transform:uppercase; color:var(--vermilion);
+}
+.timeline-title{
+  font-size:clamp(19px, 2.1vw, 29px); color:var(--bone); font-weight:400; letter-spacing:-.01em;
+}
+.timeline-sub{ font-size:13px; color:var(--muted); letter-spacing:.03em; }
+.timeline-period{ text-align:right; display:flex; flex-direction:column; gap:3px; }
+.timeline-date{
+  font-size:12px; font-weight:500; letter-spacing:.16em; text-transform:uppercase; color:var(--bone-dim);
+  font-variant-numeric:tabular-nums;
+}
+.timeline-loc{ font-size:11px; color:var(--muted); }
+
+.timeline-summary{
+  font-size:14px; line-height:1.68; color:#b0bcb5; margin:0 0 20px;
+}
+
+.timeline-facts-grid{
+  display:grid; grid-template-columns:repeat(3, 1fr); gap:14px;
+}
+.timeline-fact-card{
+  background:rgba(223,231,224,.03); border:1px solid var(--line-soft);
+  border-radius:6px; padding:18px 20px;
+  display:flex; flex-direction:column; gap:10px;
+  transition:all .35s var(--ease);
+}
+.timeline-fact-card:hover{
+  background:rgba(224,35,28,.07); border-color:rgba(224,35,28,.3);
+  transform:translate3d(0,-2px,0);
+}
+.timeline-fact-card .fact-icon{
+  width:34px; height:34px; border-radius:6px;
+  background:rgba(224,35,28,.12); border:1px solid rgba(224,35,28,.25);
+  display:grid; place-items:center; color:var(--vermilion); flex:0 0 auto;
+}
+.timeline-fact-card .fact-icon svg{ width:17px; height:17px; }
+.timeline-fact-card h4{ font-size:14px; font-weight:500; color:var(--bone); margin:0 0 4px; line-height:1.35; }
+.timeline-fact-card p{ font-size:12.5px; line-height:1.55; color:#95a19a; margin:0 0 10px; }
+.timeline-fact-card .fact-tech{ display:flex; flex-wrap:wrap; gap:5px; margin-top:auto; }
+.timeline-fact-card .fact-tech span{
+  font-size:10px; letter-spacing:.06em; padding:3px 7px; border-radius:3px;
+  background:rgba(223,231,224,.05); border:1px solid rgba(223,231,224,.1); color:var(--bone-dim);
+}
+
+/* Integrated CTA Bar at the end of Timeline */
+.timeline-cta-footer{
+  display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap;
+  padding-top:24px; margin-top:36px; border-top:1px solid var(--line-soft);
+}
+.timeline-cta-tx{ display:flex; flex-direction:column; gap:3px; max-width:440px; }
+.timeline-cta-tx b{ font-size:13.5px; font-weight:500; color:var(--bone); }
+.timeline-cta-tx span{ font-size:12px; color:var(--muted); }
+.timeline-cta-actions{ display:flex; gap:10px; flex-wrap:wrap; }
+
+/* Responsive adjustments */
+@media (max-width:1080px){
+  .bento-span-4{ grid-column:span 6; }
+  .bento-span-3{ grid-column:span 3; }
+  .bento-span-2{ grid-column:span 3; }
+  .por-strip{ grid-template-columns:1fr; }
+  .timeline-facts-grid{ grid-template-columns:1fr; }
+  .timeline-period{ text-align:left; }
+}
+@media (max-width:768px){
+  .bento-grid{ grid-template-columns:1fr; }
+  .bento-span-4, .bento-span-3, .bento-span-2{ grid-column:span 1; }
+  .exp-timeline-wrapper{ padding-left:24px; }
+  .exp-timeline-wrapper::before{ left:7px; }
+  .exp-timeline-node{ left:-24px; width:18px; height:18px; }
+  .timeline-card-header{ flex-direction:column; }
+  .timeline-cta-footer{ flex-direction:column; align-items:stretch; }
+  .timeline-cta-actions{ flex-direction:column; }
+}
+
 .fin{ min-height:100svh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
 .fin .eyebrow{ margin-bottom:26px; }
 .fin h2{ font-size:clamp(38px,7.4vw,124px); line-height:.94; letter-spacing:-.03em; text-transform:uppercase; }
@@ -901,10 +1264,10 @@ body[data-layout-footer="b"] .foot-base span:last-child{ text-align:right; }
         <path d="M6 12h32M9.5 17h25M22 8v28" stroke="#dfe7e0" stroke-width="1.2"/>
       </svg>
     </div>
-    <div class="pre-jp jp">影の道</div>
+    <div class="pre-name">AYUSH KUMAR</div>
     <div class="pre-bar"><i id="pre-fill"></i></div>
     <div class="pre-meta">
-      <span>Raising the mountain temple</span><b><span id="pre-pct">0</span>%</b>
+      <span>Initializing workspace &amp; scene</span><b><span id="pre-pct">0</span>%</b>
     </div>
   </div>
 </div>
@@ -917,13 +1280,13 @@ body[data-layout-footer="b"] .foot-base span:last-child{ text-align:right; }
       <path d="M5 13h34M9 18.4h26M22 8.5v27" stroke="#dfe7e0" stroke-width="1.5"/>
       <path d="M14 35.5h16" stroke="#dfe7e0" stroke-width="1.2" stroke-opacity=".6"/>
     </svg>
-    <span class="brand-tx"><b>KAGE</b><i>HIDDEN REALMS OF KYOTO</i></span>
+    <span class="brand-tx"><b>AYUSH KUMAR</b><i>COMPUTER SCIENCE STUDENT &amp; DEVELOPER</i></span>
   </a>
   <nav class="nav-links" id="navlinks">
-    <a class="nav-link" href="#gate" data-cursor><span>Temples</span><span class="alt">伽藍</span></a>
-    <a class="nav-link" href="#pathways" data-cursor><span>Gardens</span><span class="alt">庭園</span></a>
-    <a class="nav-link" href="#lessons" data-cursor><span>Rituals</span><span class="alt">神事</span></a>
-    <a class="nav-link" href="#eternity" data-cursor><span>Afterlight</span><span class="alt">残光</span></a>
+    <a class="nav-link" href="#gate" data-cursor><span>About</span><span class="alt">概要</span></a>
+    <a class="nav-link" href="#pathways" data-cursor><span>Skills</span><span class="alt">技術</span></a>
+    <a class="nav-link" href="#lessons" data-cursor><span>Projects</span><span class="alt">作品</span></a>
+    <a class="nav-link" href="#eternity" data-cursor><span>Experience</span><span class="alt">経歴</span></a>
   </nav>
   <button class="nav-burger" aria-label="Menu" data-cursor><i></i><i></i></button>
 </header>
@@ -933,44 +1296,43 @@ body[data-layout-footer="b"] .foot-base span:last-child{ text-align:right; }
 <!-- ============================================================ hero -->
 <section class="hero" id="hero" data-cam="0">
   <div class="hero-top">
-    <div class="eyebrow" data-rv="fade"><span class="dot"></span> Chapter 00 — The Hidden Gate</div>
+    <div class="eyebrow" data-rv="fade"><span class="dot"></span> Chapter 00 — Introduction</div>
     <h1 class="display h-hero">
-      <span class="mask-line"><span>Where stillness</span></span>
-      <span class="mask-line"><span>reveals the</span></span>
-      <span class="mask-line"><span>unseen.</span></span>
+      <span class="mask-line"><span>Engineering logic,</span></span>
+      <span class="mask-line"><span>designing</span></span>
+      <span class="mask-line"><span>the future.</span></span>
     </h1>
-    <p class="hero-sub body" data-rv="up">Enter Kyoto through its quiet thresholds, where ritual,
-      craft, and memory shape the path.</p>
+    <p class="hero-sub body" data-rv="up">B.Tech Computer Science &amp; Engineering student at MNNIT Allahabad (2028). Full-stack developer and AI builder crafting high-performance systems and interactive experiences.</p>
   </div>
 
   <div class="hero-spacer"></div>
 
   <div class="hero-foot">
-    <div class="hero-cue" data-rv="fade"><span>Scroll to enter</span><span class="track"><i></i></span></div>
+    <div class="hero-cue" data-rv="fade"><span>Scroll to explore</span><span class="track"><i></i></span></div>
     <div class="chapters" id="chips">
       <div class="chip" data-chip="0" data-rv="up" data-cursor><span class="num">01</span>
-        <span class="tx"><b>Thresholds</b><p>Discover the hidden gates that open on to deeper paths.</p></span></div>
+        <span class="tx"><b>About Me</b><p>B.Tech CSE @ MNNIT Allahabad, engineering mindset.</p></span></div>
       <div class="chip" data-chip="1" data-rv="up" data-cursor><span class="num">02</span>
-        <span class="tx"><b>Still Gardens</b><p>Witness the courts where silence gently unfolds.</p></span></div>
+        <span class="tx"><b>Core Skills</b><p>Full-stack, AI/ML, distributed systems, and core CS.</p></span></div>
       <div class="chip" data-chip="2" data-rv="up" data-cursor><span class="num">03</span>
-        <span class="tx"><b>Sacred Craft</b><p>Embrace the hands and heritage that shape devotion.</p></span></div>
+        <span class="tx"><b>Featured Projects</b><p>RPA Terminal (AIR 7), NyayaMitra, KaamPay &amp; DataFlow AI.</p></span></div>
       <div class="chip" data-chip="3" data-rv="up" data-cursor><span class="num">04</span>
-        <span class="tx"><b>Night Rituals</b><p>Explore the rites that awaken when the day is done.</p></span></div>
+        <span class="tx"><b>Experience</b><p>Web Developer @ AI Vantage, Enactus R&amp;D &amp; Hackathons.</p></span></div>
     </div>
   </div>
 
-  <a class="peek" href="#pathways" data-view="3" data-rv="fade" data-cursor aria-label="Preview: Sanmon, before the bell">
+  <a class="peek" href="skills.html" data-view="3" data-rv="fade" data-cursor aria-label="Preview: Interactive Showcase">
     <!-- data-frame, or the live view is blitted over the whole anchor and
          runs on down behind the caption instead of stopping at the frame -->
     <span class="peek-fr" data-frame></span>
     <span class="peek-play"><svg viewBox="0 0 22 22" fill="none"><path d="M8 5.6 16.4 11 8 16.4z" fill="#dfe7e0"/></svg></span>
-    <span class="peek-cap"><b class="jp">山門</b><i>Sanmon — before the bell</i></span>
+    <span class="peek-cap"><b class="jp">開発</b><i>Tech Stack &amp; Explorations</i></span>
   </a>
 
-  <div class="word-fb" aria-hidden="true">KAGE</div>
+  <div class="word-fb" aria-hidden="true">AYUSH</div>
 
   <div class="hero-side" data-rv="up">
-    <span class="v jp">影の道</span>
+    <span class="v jp">情報科学</span>
   </div>
 </section>
 
@@ -989,29 +1351,24 @@ body[data-layout-footer="b"] .foot-base span:last-child{ text-align:right; }
     </span>
   </div>
   <div class="sec-head" data-rv="fade">
-    <span class="k"><b>01</b> — The Sanmon</span><span class="rule"></span><span class="k jp">山門</span>
+    <span class="k"><b>01</b> — About Me</span><span class="rule"></span><span class="k jp">自己紹介</span>
   </div>
   <div class="gate-grid">
-    <h2 class="display h-sec" data-rv="up">Charred cypress, worn stone, one gate left open.</h2>
+    <h2 class="display h-sec" data-rv="up">Building scalable software with clean architectural precision.</h2>
     <div class="gate-copy">
-      <p class="lead" data-rv="up">Kage begins where the city stops: a mountain gate of cedar burned black,
-        standing in its own weather. The soot is not decoration. It is how a board is taught to survive a
-        hundred rainy seasons, and the first thing this place asks you to understand.</p>
-      <p class="body" data-rv="up">Climb the worn steps and the worship hall lifts out of the mist, its paper
-        screens lit from inside like a lantern the size of a house. Above the eaves a vermilion moon holds
-        its place, patient, half hidden. Nothing here is in a hurry. Neither, for the next ninety minutes,
-        are you.</p>
-      <a class="arrowlink" href="#pathways" data-rv="fade" data-cursor>
-        <span>Cross the threshold</span>
+      <p class="lead" data-rv="up">I am Ayush Kumar, a B.Tech Computer Science &amp; Engineering student at Motilal Nehru National Institute of Technology (MNNIT), Allahabad (expected 2028). Full-stack developer and builder with a track record across AI-powered products, enterprise telemetry dashboards, and client-facing production systems.</p>
+      <p class="body" data-rv="up">Based in Ghaziabad, India. Balancing core computer science coursework (DSA, OOP, DBMS, OS, Computer Networks) with shipping real products—from an 18-page production company site and e-commerce platform to national hackathon finals—known in the circuit for performant design that breaks away from templates.</p>
+      <a class="arrowlink" href="skills.html" data-rv="fade" data-cursor>
+        <span>Explore Detailed Technical Skills</span>
         <span class="ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
       </a>
     </div>
   </div>
   <div class="gate-stats" data-rv="up">
-    <div><b>05</b><span>Chapters</span></div>
-    <div><b>92</b><span>Minutes</span></div>
-    <div><b>1611</b><span>Hall raised</span></div>
-    <div><b>∞</b><span>Stillness</span></div>
+    <div><b>MNNIT</b><span>Allahabad CSE '28</span></div>
+    <div><b>600+</b><span>DSA Problems Solved</span></div>
+    <div><b>AIR 7</b><span>Frontend Battle 3.0 (6.5k+)</span></div>
+    <div><b>Top 20</b><span>Fin-O-Hack (Paytm)</span></div>
   </div>
 </section>
 
@@ -1033,33 +1390,33 @@ body[data-layout-footer="b"] .foot-base span:last-child{ text-align:right; }
     </span>
   </div>
   <div class="sec-head" data-rv="fade">
-    <span class="k"><b>02</b> — Still Gardens</span><span class="rule"></span><span class="k jp">庭園</span>
+    <span class="k"><b>02</b> — Technical Skills</span><span class="rule"></span><span class="k jp">技術分野</span>
   </div>
   <div class="cards" id="cards">
-    <article class="card" data-rv="up" data-view="0" data-cursor>
+    <a href="skills.html?category=fullstack#fullstack" class="card" data-rv="up" data-view="0" data-cursor aria-label="Explore Full Stack Engineering Skills">
       <div class="card-fr" data-frame>
-                <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
+        <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
         <i class="glow" style="--gx:80.2%; --gy:23.9%; --gr:22%; --gt:6.1s; --gt2:9.7s; --gc1:rgba(255,142,108,.50); --gc2:rgba(212,56,38,.24)"></i>
-        <div class="card-lab"><b>Approach</b><span class="jp">参道</span></div>
+        <div class="card-lab"><b>Full Stack</b><span class="jp">開発</span></div>
       </div>
-      <div class="card-meta"><span>The long climb</span><span>01 / 03</span></div>
-    </article>
-    <article class="card" data-rv="up" data-view="1" data-cursor>
+      <div class="card-meta"><span>React, TypeScript, Node, FastAPI, SQL</span><span>01 / 03</span></div>
+    </a>
+    <a href="skills.html?category=systems#systems" class="card" data-rv="up" data-view="1" data-cursor aria-label="Explore Systems & CS Foundations Skills">
       <div class="card-fr" data-frame>
-                <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
+        <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
         <i class="glow glow--flame" style="--gx:70.5%; --gy:47.2%; --gr:14%; --gt:3.7s; --gt2:5.3s; --gc1:rgba(255,198,124,.62); --gc2:rgba(226,118,40,.30)"></i>
-        <div class="card-lab"><b>Lanterns</b><span class="jp">灯籠</span></div>
+        <div class="card-lab"><b>AI &amp; Core CS</b><span class="jp">基盤</span></div>
       </div>
-      <div class="card-meta"><span>Lantern court</span><span>02 / 03</span></div>
-    </article>
-    <article class="card" data-rv="up" data-view="2" data-cursor>
+      <div class="card-meta"><span>RAG, LLMs, C++, DSA, OS, Networks</span><span>02 / 03</span></div>
+    </a>
+    <a href="skills.html?category=graphics#graphics" class="card" data-rv="up" data-view="2" data-cursor aria-label="Explore Graphics & Cloud Skills">
       <div class="card-fr" data-frame>
-                <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
+        <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
         <i class="glow" style="--gx:48.0%; --gy:16.8%; --gr:20%; --gt:7.3s; --gt2:11.2s; --gc1:rgba(255,138,104,.52); --gc2:rgba(208,54,36,.24)"></i>
-        <div class="card-lab"><b>Moonwater</b><span class="jp">月影</span></div>
+        <div class="card-lab"><b>Graphics &amp; Cloud</b><span class="jp">応用</span></div>
       </div>
-      <div class="card-meta"><span>The wet court</span><span>03 / 03</span></div>
-    </article>
+      <div class="card-meta"><span>Three.js, WebGL, Docker, Linux, CI/CD</span><span>03 / 03</span></div>
+    </a>
   </div>
 </section>
 
@@ -1078,49 +1435,96 @@ body[data-layout-footer="b"] .foot-base span:last-child{ text-align:right; }
     </span>
   </div>
   <div class="sec-head" data-rv="fade">
-    <span class="k"><b>03</b> — Sacred Craft</span><span class="rule"></span><span class="k jp">手業</span>
+    <span class="k"><b>03</b> — Featured Projects</span><span class="rule"></span><span class="k jp">実績作品</span>
   </div>
   <div class="cur-head">
-    <h2 class="display h-sec" data-rv="up">Five chapters. Ninety minutes. One quiet mind.</h2>
-    <p class="body-lg" data-rv="up">Each chapter is a walk, not a lecture. You arrive at the gate, climb the
-      steps, sit with the lantern, and leave with one thing worth keeping.</p>
+    <h2 class="display h-sec" data-rv="up">Production platforms, telemetry systems &amp; AI architectures.</h2>
+    <p class="body-lg" data-rv="up">Each project embodies architectural rigor, sub-millisecond efficiency, and creative computational design.</p>
   </div>
   <div class="cur" id="cur">
     <div class="les" data-les="0" data-cursor>
       <span class="k">01</span>
-      <h3>The Hidden Gate<em class="jp">山門</em></h3>
-      <p>Why a gate is a sentence, and what you agree to when you walk under one.</p>
-      <span class="t">14 min</span><i class="bar"></i>
+      <h3>RPA Terminal<em class="jp">Real-Time Telemetry</em></h3>
+      <p>Zero-dependency virtualized data grid sustaining 60fps streaming 500+ live telemetry rows over a 50k dataset with Welford's anomaly detection &amp; ghost replay. National Rank 7 / ~6,500 (Frontend Battle 3.0).</p>
+      <div class="les-foot">
+        <span class="t">React / TypeScript / Vite</span>
+        <a href="https://rpa-terminal.vercel.app/" target="_blank" rel="noopener noreferrer" class="les-live-btn" data-cursor onclick="event.stopPropagation()">
+          <span>Live Site</span>
+          <svg viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M4.5 3H9V7.5" stroke="currentColor" stroke-width="1.3"/></svg>
+        </a>
+      </div>
+      <i class="bar"></i>
     </div>
     <div class="les" data-les="1" data-cursor>
       <span class="k">02</span>
-      <h3>Borrowed Scenery<em class="jp">借景</em></h3>
-      <p>Shakkei: composing with a mountain you will never own.</p>
-      <span class="t">18 min</span><i class="bar"></i>
+      <h3>NyayaMitra<em class="jp">AI Legal Assistant</em></h3>
+      <p>Multi-agent RAG pipeline (Retriever → Reasoner → Formatter) over Supreme Court &amp; High Court judgments with MongoDB citation pipelines and multi-provider LLM fallbacks (Groq, OpenRouter, Ollama).</p>
+      <div class="les-foot">
+        <span class="t">Python / FastAPI / MongoDB / RAG</span>
+        <a href="https://oosc-4-0-ai-slayers-gamma.vercel.app" target="_blank" rel="noopener noreferrer" class="les-live-btn" data-cursor onclick="event.stopPropagation()">
+          <span>Live Site</span>
+          <svg viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M4.5 3H9V7.5" stroke="currentColor" stroke-width="1.3"/></svg>
+        </a>
+      </div>
+      <i class="bar"></i>
     </div>
     <div class="les" data-les="2" data-cursor>
       <span class="k">03</span>
-      <h3>Charred Cypress<em class="jp">焼杉</em></h3>
-      <p>Yakisugi: burning a board black so the weather will let it live.</p>
-      <span class="t">21 min</span><i class="bar"></i>
+      <h3>KaamPay<em class="jp">AI Expense Platform</em></h3>
+      <p>AI-driven expense management platform auto-categorizing transactions with Gemini API receipt understanding, analytics dashboards, and Razorpay payments. Finalist Top 20 of 500 teams at Fin-O-Hack (Paytm).</p>
+      <div class="les-foot">
+        <span class="t">React / Node.js / PostgreSQL</span>
+        <a href="https://kaampay.vercel.app/" target="_blank" rel="noopener noreferrer" class="les-live-btn" data-cursor onclick="event.stopPropagation()">
+          <span>Live Site</span>
+          <svg viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M4.5 3H9V7.5" stroke="currentColor" stroke-width="1.3"/></svg>
+        </a>
+      </div>
+      <i class="bar"></i>
     </div>
     <div class="les" data-les="3" data-cursor>
       <span class="k">04</span>
-      <h3>Lantern Light<em class="jp">灯籠</em></h3>
-      <p>How a single ember decides the scale of everything around it.</p>
-      <span class="t">17 min</span><i class="bar"></i>
+      <h3>DataFlow AI<em class="jp">High-Perf SaaS</em></h3>
+      <p>Zero-library SaaS architecture with a hand-rolled pub/sub store for isolated real-time pricing re-renders with sub-200ms load time over 100,000 rows and bento-to-accordion responsive transitions.</p>
+      <div class="les-foot">
+        <span class="t">Vanilla JS / CSS</span>
+        <a href="https://dataflow-ai-murex.vercel.app/" target="_blank" rel="noopener noreferrer" class="les-live-btn" data-cursor onclick="event.stopPropagation()">
+          <span>Live Site</span>
+          <svg viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M4.5 3H9V7.5" stroke="currentColor" stroke-width="1.3"/></svg>
+        </a>
+      </div>
+      <i class="bar"></i>
     </div>
     <div class="les" data-les="4" data-cursor>
       <span class="k">05</span>
-      <h3>The Vermilion Moon<em class="jp">朱月</em></h3>
-      <p>Why the moon burns red over the valley, and what the garden does with it.</p>
-      <span class="t">22 min</span><i class="bar"></i>
+      <h3>Freelance Sites<em class="jp">Client Work</em></h3>
+      <p>Freelance web development for real clients — production sites built end-to-end, from design to deployment.</p>
+      <div class="les-foot">
+        <div class="les-tags">
+          <a href="https://sparkle-six-rust.vercel.app/" target="_blank" rel="noopener noreferrer" class="les-tag-btn" data-cursor onclick="event.stopPropagation()">
+            <span>Sparkle</span>
+            <svg viewBox="0 0 10 10" fill="none" width="8" height="8"><path d="M2.5 7.5L7.5 2.5M3.75 2.5H7.5V6.25" stroke="currentColor" stroke-width="1.2"/></svg>
+          </a>
+          <a href="https://lawfirm-six-pink.vercel.app/" target="_blank" rel="noopener noreferrer" class="les-tag-btn" data-cursor onclick="event.stopPropagation()">
+            <span>Vadhera &amp; Associates</span>
+            <svg viewBox="0 0 10 10" fill="none" width="8" height="8"><path d="M2.5 7.5L7.5 2.5M3.75 2.5H7.5V6.25" stroke="currentColor" stroke-width="1.2"/></svg>
+          </a>
+          <a href="https://aivantage-rust.vercel.app/" target="_blank" rel="noopener noreferrer" class="les-tag-btn" data-cursor onclick="event.stopPropagation()">
+            <span>AIVantage</span>
+            <svg viewBox="0 0 10 10" fill="none" width="8" height="8"><path d="M2.5 7.5L7.5 2.5M3.75 2.5H7.5V6.25" stroke="currentColor" stroke-width="1.2"/></svg>
+          </a>
+          <a href="https://nyaya-mitra-one.vercel.app/" target="_blank" rel="noopener noreferrer" class="les-tag-btn" data-cursor onclick="event.stopPropagation()">
+            <span>NyayaMitra</span>
+            <svg viewBox="0 0 10 10" fill="none" width="8" height="8"><path d="M2.5 7.5L7.5 2.5M3.75 2.5H7.5V6.25" stroke="currentColor" stroke-width="1.2"/></svg>
+          </a>
+        </div>
+      </div>
+      <i class="bar"></i>
     </div>
   </div>
 </section>
 
 <!-- ============================================================ chapter IV -->
-<section class="sec fin" id="eternity" data-cam="4">
+<section class="sec exp-section" id="eternity" data-cam="4">
   <!-- foreground: the closing horizon: hill, ruins, grass, and the last branch -->
   <div class="fg" data-fg="eternity" aria-hidden="true">
     <span class="fg-el fg-hill" data-fg-in="up">
@@ -1136,14 +1540,367 @@ body[data-layout-footer="b"] .foot-base span:last-child{ text-align:right; }
       <img src="secret-pathways-assets/foreground/png/sakura-branch.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async">
     </span>
   </div>
-  <div class="eyebrow" data-rv="fade">Chapter 04 — Afterlight</div>
-  <h2 class="display" data-rv="up">Afterlight</h2>
-  <p class="body-lg" data-rv="up">The gate does not close behind you. Take the walk whenever the noise
-    gets loud — it is always the same path, and never the same light.</p>
-  <a class="cta" href="#top" data-rv="fade" data-cursor>
-    <i></i><span>Begin the walk</span>
-    <svg viewBox="0 0 14 14" fill="none" width="13" height="13"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg>
-  </a>
+
+  <div class="sec-head" data-rv="fade">
+    <span class="k"><b>04</b> — Milestones &amp; Track Record</span><span class="rule"></span><span class="k jp">実績・経歴</span>
+  </div>
+
+  <div class="exp-main-head">
+    <h2 class="display h-sec" data-rv="up">Engineering Journey, Leadership &amp; Milestones</h2>
+    <p class="body-lg" data-rv="up">A comprehensive overview of competitive achievements, positions of responsibility, and production engineering experience.</p>
+  </div>
+
+  <!-- ── SUBSECTION 1: ACHIEVEMENTS & RECOGNITION (BENTO GRID) ── -->
+  <div class="exp-sub-section" id="achievements">
+    <div class="sub-sec-head" data-rv="fade">
+      <span class="sub-num">04.1</span>
+      <h3>Achievements &amp; Recognition</h3>
+      <span class="sub-rule"></span>
+      <span class="sub-jp">表彰・実績</span>
+    </div>
+
+    <div class="bento-grid" data-rv="up">
+      <!-- 1. Frontend Battle 3.0 (Hero Bento Card - Span 4) -->
+      <div class="bento-card bento-span-4">
+        <div class="bento-top">
+          <span class="bento-badge">National Finalist · AIR 7</span>
+          <div class="bento-metric">#7</div>
+        </div>
+        <div class="bento-content">
+          <h4>Frontend Battle 3.0 — National Rank 7</h4>
+          <div class="bento-inst">IIT Bhubaneswar · AIR 7 of ~6,500 candidates nationally</div>
+          <p>Engineered RPA Terminal, an interactive terminal UI with custom command parser, dynamic command execution, and WebGL ambient background shaders.</p>
+        </div>
+        <div class="bento-tags">
+          <span>IIT Bhubaneswar</span>
+          <span>AIR 7 / ~6,500</span>
+          <span>RPA Terminal</span>
+          <span>WebGL</span>
+        </div>
+      </div>
+
+      <!-- 2. Fin-O-Hack (Span 2) -->
+      <div class="bento-card bento-span-2">
+        <div class="bento-top">
+          <span class="bento-badge">Hackathon Finalist</span>
+          <div class="bento-metric">Top 20</div>
+        </div>
+        <div class="bento-content">
+          <h4>Fin-O-Hack (Paytm × DTU)</h4>
+          <div class="bento-inst">Paytm × ASSETS DTU · Top 20 of 500+ teams</div>
+          <p>Built KaamPay, an automated micro-payroll and wage escrow platform for India's unorganized workforce.</p>
+        </div>
+        <div class="bento-tags">
+          <span>Paytm × DTU</span>
+          <span>KaamPay</span>
+          <span>FinTech</span>
+        </div>
+      </div>
+
+      <!-- 3. CodeChef Starters 204 (Span 2) -->
+      <div class="bento-card bento-span-2">
+        <div class="bento-top">
+          <span class="bento-badge">Competitive Programming</span>
+          <div class="bento-metric">AIR 563</div>
+        </div>
+        <div class="bento-content">
+          <h4>CodeChef Starters 204</h4>
+          <div class="bento-inst">Global Competitive Programming Rating Rank</div>
+          <p>High-percentile algorithmic performance solving complex mathematical, greedy, and dynamic programming challenges.</p>
+        </div>
+        <div class="bento-tags">
+          <span>CodeChef</span>
+          <span>Algorithms</span>
+          <span>AIR 563</span>
+        </div>
+      </div>
+
+      <!-- 4. DSA Problems Solved (Span 2) -->
+      <div class="bento-card bento-span-2">
+        <div class="bento-top">
+          <span class="bento-badge">Problem Solving</span>
+          <div class="bento-metric">600+</div>
+        </div>
+        <div class="bento-content">
+          <h4>DSA Problems Solved</h4>
+          <div class="bento-inst">LeetCode, Codeforces &amp; CodeChef</div>
+          <p>Mastery across Graphs, Trees, Dynamic Programming, Segment Trees, and Advanced Data Structures.</p>
+        </div>
+        <div class="bento-tags">
+          <span>LeetCode</span>
+          <span>Codeforces</span>
+          <span>C++</span>
+        </div>
+      </div>
+
+      <!-- 5. Google × Kaggle AI Agents Capstone (Span 2) -->
+      <div class="bento-card bento-span-2">
+        <div class="bento-top">
+          <span class="bento-badge">Google × Kaggle Certified</span>
+          <div class="bento-metric">Capstone</div>
+        </div>
+        <div class="bento-content">
+          <h4>Google × Kaggle AI Agents</h4>
+          <div class="bento-inst">Certified in 5-Day Intensive Track</div>
+          <p>Shipped StudyBuddy, an autonomous 4-agent academic scheduler leveraging Gemini API and agentic orchestration.</p>
+        </div>
+        <div class="bento-tags">
+          <span>Google Cloud</span>
+          <span>Multi-Agent</span>
+          <span>Gemini API</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SUBSECTION 2: POSITIONS OF RESPONSIBILITY (HORIZONTAL STRIP) ── -->
+  <div class="exp-sub-section" id="leadership">
+    <div class="sub-sec-head" data-rv="fade">
+      <span class="sub-num">04.2</span>
+      <h3>Positions of Responsibility</h3>
+      <span class="sub-rule"></span>
+      <span class="sub-jp">役職・組織</span>
+    </div>
+
+    <div class="por-strip" data-rv="up">
+      <!-- 1. Enactus R&D -->
+      <div class="por-strip-card">
+        <div class="por-header">
+          <div class="por-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+          </div>
+          <span class="por-tenure">2025 – Present</span>
+        </div>
+        <h4>R&amp;D Dept, Enactus</h4>
+        <div class="por-org">Enactus MNNIT Allahabad</div>
+        <p>Leading technical research, prototyping community-driven social entrepreneurship technology, and developing production software solutions.</p>
+        <span class="por-chip">Research &amp; Development</span>
+      </div>
+
+      <!-- 2. GAC 2025 Lead -->
+      <div class="por-strip-card">
+        <div class="por-header">
+          <div class="por-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+          </div>
+          <span class="por-tenure">2025</span>
+        </div>
+        <h4>Stall Operations Lead, GAC 2025</h4>
+        <div class="por-org">Global Alumni Convention · MNNIT</div>
+        <p>Led operational logistics, booth management, and cross-team coordination for MNNIT's flagship international alumni convention.</p>
+        <span class="por-chip">Operations Lead</span>
+      </div>
+
+      <!-- 3. Swagat 2025 -->
+      <div class="por-strip-card">
+        <div class="por-header">
+          <div class="por-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <span class="por-tenure">2025</span>
+        </div>
+        <h4>Organising Committee, Swagat 2025</h4>
+        <div class="por-org">MNNIT Allahabad</div>
+        <p>Coordinated university orientation, induction sessions, and technical onboarding for incoming undergraduate engineering batches.</p>
+        <span class="por-chip">Student Induction</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SUBSECTION 3: EXPERIENCE & EDUCATION TIMELINE ── -->
+  <div class="exp-sub-section" id="experience">
+    <div class="sub-sec-head" data-rv="fade">
+      <span class="sub-num">04.3</span>
+      <h3>Experience &amp; Education</h3>
+      <span class="sub-rule"></span>
+      <span class="sub-jp">経歴・学歴</span>
+    </div>
+
+    <!-- Spine & Node Vertical Timeline -->
+    <div class="exp-timeline-wrapper">
+
+      <!-- ENTRY 1: High School -->
+      <div class="exp-timeline-item" data-rv="up">
+        <div class="exp-timeline-node"><i></i></div>
+        <div class="exp-timeline-card">
+          <div class="timeline-card-header">
+            <div class="timeline-role-meta">
+              <span class="timeline-tag">01 · Senior Secondary Education</span>
+              <h3 class="timeline-title">Higher Secondary (Class XII)</h3>
+              <span class="timeline-sub">Senior Secondary Board Education · Science &amp; Mathematics</span>
+            </div>
+            <div class="timeline-period">
+              <span class="timeline-date">Score: 93.8%</span>
+              <span class="timeline-loc">Ghaziabad, India</span>
+            </div>
+          </div>
+          <p class="timeline-summary">Completed senior secondary education with a focus on science and mathematics, building strong analytical and calculus foundations.</p>
+          <div class="timeline-facts-grid">
+            <div class="timeline-fact-card">
+              <div class="fact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+              </div>
+              <div>
+                <h4>Academic Distinction — 93.8%</h4>
+                <p>Graduated with high distinction in senior secondary board examinations with top percentile standing.</p>
+                <div class="fact-tech"><span>Aggregate: 93.8%</span><span>Distinction</span></div>
+              </div>
+            </div>
+            <div class="timeline-fact-card">
+              <div class="fact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              </div>
+              <div>
+                <h4>Science &amp; Mathematics Focus</h4>
+                <p>Completed senior secondary education with a focus on science and mathematics, building strong analytical foundations.</p>
+                <div class="fact-tech"><span>Physics</span><span>Chemistry</span><span>Mathematics</span></div>
+              </div>
+            </div>
+            <div class="timeline-fact-card">
+              <div class="fact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+              </div>
+              <div>
+                <h4>Algorithmic Reasoning</h4>
+                <p>Early dedication to mathematical logic, calculus, and introductory computer programming.</p>
+                <div class="fact-tech"><span>Logic</span><span>Calculus</span><span>Computing</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ENTRY 2: B.Tech MNNIT -->
+      <div class="exp-timeline-item" data-rv="up">
+        <div class="exp-timeline-node"><i></i></div>
+        <div class="exp-timeline-card">
+          <div class="timeline-card-header">
+            <div class="timeline-role-meta">
+              <span class="timeline-tag">02 · Undergraduate Degree</span>
+              <h3 class="timeline-title">B.Tech, Computer Science &amp; Engineering</h3>
+              <span class="timeline-sub">Motilal Nehru National Institute of Technology (MNNIT), Allahabad</span>
+            </div>
+            <div class="timeline-period">
+              <span class="timeline-date">2024 – 2028 (Expected)</span>
+              <span class="timeline-loc">Prayagraj, Uttar Pradesh · India</span>
+            </div>
+          </div>
+          <p class="timeline-summary">Pursuing core CS fundamentals — DSA, OOP, DBMS, OS, Computer Networks — while shipping production software alongside coursework.</p>
+          <div class="timeline-facts-grid">
+            <div class="timeline-fact-card">
+              <div class="fact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              </div>
+              <div>
+                <h4>Core CS Academic Foundations</h4>
+                <p>Theoretical and practical rigor across data structures, system design, operating systems, and computer networks.</p>
+                <div class="fact-tech"><span>DSA</span><span>OOP</span><span>DBMS</span><span>OS</span><span>Networks</span></div>
+              </div>
+            </div>
+            <div class="timeline-fact-card">
+              <div class="fact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <div>
+                <h4>Parallel Production Shipping</h4>
+                <p>Balancing institute academics with production client sites, real-time telemetry engines, and hackathon platforms.</p>
+                <div class="fact-tech"><span>Full-Stack</span><span>AI Systems</span><span>WebGL</span></div>
+              </div>
+            </div>
+            <div class="timeline-fact-card">
+              <div class="fact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+              </div>
+              <div>
+                <h4>Campus Impact &amp; Research</h4>
+                <p>Active contributor to institute departmental R&amp;D projects, hackathon initiatives, and technical societies.</p>
+                <div class="fact-tech"><span>Enactus R&amp;D</span><span>Hackathons</span><span>CodeStart 36th</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ENTRY 3: Web Developer — AIVantage -->
+      <div class="exp-timeline-item" data-rv="up">
+        <div class="exp-timeline-node"><i></i></div>
+        <div class="exp-timeline-card">
+          <div class="timeline-card-header">
+            <div class="timeline-role-meta">
+              <span class="timeline-tag">03 · Industry Experience</span>
+              <h3 class="timeline-title">Web Developer — AI Vantage</h3>
+              <span class="timeline-sub">AIVantage Tech Services Pvt. Ltd.</span>
+            </div>
+            <div class="timeline-period">
+              <span class="timeline-date">June 2026 – July 2026</span>
+              <span class="timeline-loc">Ghaziabad / Remote · India</span>
+            </div>
+          </div>
+          <p class="timeline-summary">Shipped high-impact client production platforms and enterprise web architectures with sub-millisecond execution.</p>
+          <div class="timeline-facts-grid">
+            <div class="timeline-fact-card">
+              <div class="fact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+              </div>
+              <div>
+                <h4>18-Page Production Website &amp; WebGL Hero</h4>
+                <p>Shipped the company's 18-page production website with a custom WebGL "Cognitive Mesh" interactive hero.</p>
+                <div class="fact-tech"><span>Three.js</span><span>GLSL Shaders</span><span>Vanilla JS / CSS</span></div>
+              </div>
+            </div>
+            <div class="timeline-fact-card">
+              <div class="fact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+              </div>
+              <div>
+                <h4>Delivered Client Production E-Commerce</h4>
+                <p>Delivered a client e-commerce platform (React 18, Zustand, Firebase) with 42+ products across 7 categories.</p>
+                <div class="fact-tech"><span>React 18</span><span>Zustand</span><span>Firebase</span></div>
+              </div>
+            </div>
+            <div class="timeline-fact-card">
+              <div class="fact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              </div>
+              <div>
+                <h4>Full-Stack Solutions &amp; Client Delivery</h4>
+                <p>Contributed to full-stack product development and client-facing solutions with sub-millisecond execution.</p>
+                <div class="fact-tech"><span>REST APIs</span><span>Node.js</span><span>Performance</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Integrated Clean CTA Buttons -->
+    <div class="timeline-cta-footer" data-rv="fade">
+      <div class="timeline-cta-tx">
+        <b>Ready to build something impactful?</b>
+        <span>Open for software engineering roles, full-stack development, and technical collaborations.</span>
+      </div>
+      <div class="timeline-cta-actions">
+        <a class="cta-btn primary" href="mailto:ayushhk.212@gmail.com" data-cursor>
+          <span>Get in Touch (Email)</span>
+          <svg viewBox="0 0 14 14" fill="none" width="11" height="11"><path d="M3 11 11 3M5 3h6v6" stroke="#ffffff" stroke-width="1.4"/></svg>
+        </a>
+        <a class="cta-btn secondary" href="skills.html" data-cursor>
+          <span>View Detailed Skills</span>
+          <svg viewBox="0 0 14 14" fill="none" width="11" height="11"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.4"/></svg>
+        </a>
+        <a class="cta-btn secondary" href="https://github.com/Ayushk212" target="_blank" rel="noreferrer" data-cursor>
+          <span>GitHub</span>
+          <svg viewBox="0 0 14 14" fill="none" width="11" height="11"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.4"/></svg>
+        </a>
+        <a class="cta-btn secondary" href="https://linkedin.com/in/ayush212" target="_blank" rel="noreferrer" data-cursor>
+          <span>LinkedIn</span>
+          <svg viewBox="0 0 14 14" fill="none" width="11" height="11"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.4"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
 </section>
 
 <!-- ============================================================ footer -->
@@ -1166,31 +1923,31 @@ body[data-layout-footer="b"] .foot-base span:last-child{ text-align:right; }
         <circle cx="22" cy="25" r="8.6" fill="#e0231c" fill-opacity=".9"/>
         <path d="M5 13h34M9 18.4h26M22 8.5v27" stroke="#dfe7e0" stroke-width="1.5"/>
       </svg>
-      <p>A five-chapter night walk through a Kyoto mountain temple. Three illustrated garden field notes
-        sit inside a live Three.js sanctuary.</p>
+      <p>Ayush Kumar — B.Tech Computer Science &amp; Engineering student at MNNIT Allahabad (2028). Full-stack engineer, AI systems builder, and competitive programmer.</p>
     </div>
-    <div><h4>Chapters</h4><ul>
-      <li><a href="#gate" data-cursor>The Sanmon</a></li>
-      <li><a href="#pathways" data-cursor>Still Gardens</a></li>
-      <li><a href="#lessons" data-cursor>Sacred Craft</a></li>
-      <li><a href="#eternity" data-cursor>Afterlight</a></li>
+    <div><h4>Sections</h4><ul>
+      <li><a href="#gate" data-cursor>About</a></li>
+      <li><a href="skills.html" data-cursor>Skills (Detailed)</a></li>
+      <li><a href="#lessons" data-cursor>Projects</a></li>
+      <li><a href="#eternity" data-cursor>Experience</a></li>
     </ul></div>
-    <div><h4>Practice</h4><ul>
-      <li><a href="#lessons" data-cursor>Borrowed scenery</a></li>
-      <li><a href="#lessons" data-cursor>Lantern light</a></li>
-      <li><a href="#lessons" data-cursor>Charred cypress</a></li>
-      <li><a href="#lessons" data-cursor>Raked gravel</a></li>
+    <div><h4>Specializations</h4><ul>
+      <li><a href="skills.html?category=fullstack#fullstack" data-cursor>Full Stack Engineering</a></li>
+      <li><a href="skills.html?category=systems#systems" data-cursor>AI &amp; Core Computer Science</a></li>
+      <li><a href="skills.html?category=graphics#graphics" data-cursor>Three.js, WebGL &amp; Cloud</a></li>
+      <li><a href="https://leetcode.com/Ayush_k212" target="_blank" rel="noreferrer" data-cursor>Competitive Programming</a></li>
     </ul></div>
-    <div><h4>Elsewhere</h4><ul>
-      <li><a href="#top" data-cursor>Journal</a></li>
-      <li><a href="#top" data-cursor>Field notes</a></li>
-      <li><a href="#top" data-cursor>Colophon</a></li>
+    <div><h4>Connect</h4><ul>
+      <li><a href="mailto:ayushhk.212@gmail.com" data-cursor>ayushhk.212@gmail.com</a></li>
+      <li><a href="https://github.com/Ayushk212" target="_blank" rel="noreferrer" data-cursor>GitHub / Ayushk212</a></li>
+      <li><a href="https://linkedin.com/in/ayush212" target="_blank" rel="noreferrer" data-cursor>LinkedIn / ayush212</a></li>
+      <li><a href="https://leetcode.com/Ayush_k212" target="_blank" rel="noreferrer" data-cursor>LeetCode / Ayush_k212</a></li>
     </ul></div>
   </div>
   <div class="foot-base">
-    <span>© 2026 Kage — Kage no Michi</span>
-    <span class="jp">静けさは一つの技である</span>
-    <span>WebGL · Onest · Kyoto</span>
+    <span>© 2026 Ayush Kumar — MNNIT Allahabad</span>
+    <span class="jp">創造・探求・構築</span>
+    <span>Computer Science · Engineering · Portfolio</span>
   </div>
 </footer>
 
@@ -3024,16 +3781,20 @@ function buildWordmark() {
      Four letters at the old tracking put a 400-pixel cap height across the
      scene; the letters are spaced out instead, which keeps the type edge to
      edge while the caps come back down to the height of the headline block. */
-  const SZ = 320, TRACK = .40, PAD = 26;
+  const SZ = 320, TRACK = .08, PAD = 26;
   const m = cvs(4, 4).getContext('2d');
   m.font = '600 ' + SZ + 'px Wordmark, sans-serif';
   m.textBaseline = 'alphabetic'; m.textAlign = 'left';
-  const word = 'KAGE', gl = [];
+  const word = 'AYUSH', gl = [];
   let pen = 0, ascMax = 0, descMax = 0, xMin = 1e9, xMax = -1e9;
   for (const ch of word) {
     const t = m.measureText(ch);
-    const g = { ch: ch, adv: t.width, asc: t.actualBoundingBoxAscent, desc: t.actualBoundingBoxDescent,
-                l: t.actualBoundingBoxLeft, r: t.actualBoundingBoxRight, pen: pen };
+    const asc = t.actualBoundingBoxAscent || SZ * 0.7;
+    const desc = t.actualBoundingBoxDescent || SZ * 0.1;
+    const left = t.actualBoundingBoxLeft || 0;
+    const right = t.actualBoundingBoxRight || t.width;
+    const g = { ch: ch, adv: t.width, asc: asc, desc: desc,
+                l: left, r: right, pen: pen };
     gl.push(g);
     ascMax = Math.max(ascMax, g.asc); descMax = Math.max(descMax, g.desc);
     xMin = Math.min(xMin, pen - g.l); xMax = Math.max(xMax, pen + g.r);
@@ -4130,7 +4891,7 @@ function layoutWord() {
      as the six-letter word could afford to, decapitates the K and the E. The
      narrow branch is held a little inside the edge because a phone frame has
      no gutter to lose the tracking that trails the final letter into. */
-  const fill = narrow ? .96 : 1.00;
+  const fill = narrow ? .88 : .74;
   const s = (R.x - L.x) * fill / WORD.ink.w;
   /* on a tall frame the mounds sit near mid-height, so the baseline has to
      ride above them or the whole word disappears into the grass */
@@ -4398,6 +5159,14 @@ function wireNav() {
     if (window.__lenis && !REDUCE) window.__lenis.scrollTo(dest, { duration: 1.6 });
     else scrollTo({ top: dest, behavior: REDUCE ? 'auto' : 'smooth' });
   }));
+  $$('.cards .card, .peek').forEach(card => {
+    card.addEventListener('click', () => {
+      const href = card.getAttribute('href');
+      if (href && !href.startsWith('#')) {
+        window.location.href = href;
+      }
+    });
+  });
 }
 
 function wireFocus() {
@@ -4639,7 +5408,7 @@ function updateWorld(dt) {
   if (WORD.group) {
     const near = smooth(0.02, 0.92, RIG.smooth);
     WORD.glyphs.forEach((g, i) => {
-      const st = clamp((WORD.reveal - i * .075) / .62, 0, 1);
+      const st = clamp((WORD.reveal - i * .065) / .60, 0, 1);
       const e = easeOut(st);
       g.position.y = g.userData.baseY - (1 - e) * (WORD.ink.asc * 1.15);
       g.material.opacity = e * (1 - near * .96);
