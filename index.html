@@ -3437,6 +3437,53 @@
         transform: none !important;
       }
     }
+
+    /* Center "CLICK ME / EXPLORE" affordance badge on skill cards */
+    .card-fr {
+      position: relative;
+    }
+    .card-center-cta {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 6;
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 18px;
+      background: rgba(8, 12, 18, 0.76);
+      backdrop-filter: blur(14px) saturate(1.4);
+      -webkit-backdrop-filter: blur(14px) saturate(1.4);
+      border: 1px solid rgba(224, 35, 28, 0.55);
+      border-radius: 100px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7), 0 0 16px rgba(224, 35, 28, 0.3);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card-center-cta span {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #ffffff;
+      white-space: nowrap;
+    }
+    .card-center-cta svg {
+      width: 10px;
+      height: 10px;
+      stroke: #ffffff;
+      transition: transform 0.3s ease;
+    }
+    .card:hover .card-center-cta {
+      background: rgba(224, 35, 28, 0.92);
+      border-color: rgba(255, 255, 255, 0.85);
+      transform: translate(-50%, -50%) scale(1.08);
+      box-shadow: 0 8px 30px rgba(224, 35, 28, 0.65), 0 0 24px rgba(255, 255, 255, 0.35);
+    }
+    .card:hover .card-center-cta svg {
+      transform: translate(2px, -2px);
+    }
   </style>
 </head>
 
@@ -3625,6 +3672,10 @@
               </svg></span>
             <i class="glow"
               style="--gx:80.2%; --gy:23.9%; --gr:22%; --gt:6.1s; --gt2:9.7s; --gc1:rgba(255,142,108,.50); --gc2:rgba(212,56,38,.24)"></i>
+            <div class="card-center-cta">
+              <span>CLICK ME TO EXPLORE</span>
+              <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
             <div class="card-lab"><b>Full Stack</b><span class="jp">開発</span></div>
           </div>
           <div class="card-meta"><span>React, TypeScript, Node, FastAPI, SQL</span><span>01 / 03</span></div>
@@ -3637,6 +3688,10 @@
               </svg></span>
             <i class="glow glow--flame"
               style="--gx:70.5%; --gy:47.2%; --gr:14%; --gt:3.7s; --gt2:5.3s; --gc1:rgba(255,198,124,.62); --gc2:rgba(226,118,40,.30)"></i>
+            <div class="card-center-cta">
+              <span>CLICK ME TO EXPLORE</span>
+              <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
             <div class="card-lab"><b>AI &amp; Core CS</b><span class="jp">基盤</span></div>
           </div>
           <div class="card-meta"><span>RAG, LLMs, C++, DSA, OS, Networks</span><span>02 / 03</span></div>
@@ -3649,6 +3704,10 @@
               </svg></span>
             <i class="glow"
               style="--gx:48.0%; --gy:16.8%; --gr:20%; --gt:7.3s; --gt2:11.2s; --gc1:rgba(255,138,104,.52); --gc2:rgba(208,54,36,.24)"></i>
+            <div class="card-center-cta">
+              <span>CLICK ME TO EXPLORE</span>
+              <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
             <div class="card-lab"><b>Graphics &amp; Cloud</b><span class="jp">応用</span></div>
           </div>
           <div class="card-meta"><span>Three.js, WebGL, Docker, Linux, CI/CD</span><span>03 / 03</span></div>
