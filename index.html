@@ -2057,8 +2057,10 @@
     /* Redesigned Closing CTA Banner Card */
     .timeline-cta-footer {
       display: flex;
-      flex-direction: column;
-      gap: 24px;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
       padding: clamp(28px, 4vw, 42px) clamp(24px, 4vw, 44px);
       margin-top: clamp(52px, 7vh, 88px);
       margin-bottom: clamp(16px, 3vh, 32px);
@@ -2093,7 +2095,8 @@
       display: flex;
       flex-direction: column;
       gap: 6px;
-      max-width: 680px;
+      flex: 1 1 auto;
+      min-width: 0;
     }
 
     .timeline-cta-tx b {
@@ -2112,10 +2115,18 @@
 
     .timeline-cta-actions {
       display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .timeline-cta-actions-row {
+      display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 10px;
       flex-wrap: wrap;
-      padding-top: 4px;
+      justify-content: flex-end;
     }
 
     .cta-btn {
@@ -2254,20 +2265,23 @@
       }
 
       .timeline-cta-footer {
+        flex-direction: column;
+        align-items: flex-start;
         padding: 24px 20px;
-        gap: 18px;
+        gap: 20px;
       }
 
       .timeline-cta-actions {
-        flex-direction: column;
         align-items: stretch;
-        gap: 10px;
         width: 100%;
+      }
+
+      .timeline-cta-actions-row {
+        justify-content: flex-start;
       }
 
       .timeline-cta-actions .cta-btn {
         justify-content: center;
-        width: 100%;
       }
     }
 
@@ -4450,26 +4464,28 @@
                 <path d="M3 11 11 3M5 3h6v6" stroke="#ffffff" stroke-width="1.4" />
               </svg>
             </a>
-            <a class="cta-btn secondary" href="skills.html" data-cursor>
-              <span>View Detailed Skills</span>
-              <svg viewBox="0 0 14 14" fill="none" width="11" height="11">
-                <path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.4" />
-              </svg>
-            </a>
-            <a class="cta-btn secondary" href="https://github.com/Ayushk212" target="_blank" rel="noreferrer"
-              data-cursor>
-              <span>GitHub</span>
-              <svg viewBox="0 0 14 14" fill="none" width="11" height="11">
-                <path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.4" />
-              </svg>
-            </a>
-            <a class="cta-btn secondary" href="https://linkedin.com/in/ayush212" target="_blank" rel="noreferrer"
-              data-cursor>
-              <span>LinkedIn</span>
-              <svg viewBox="0 0 14 14" fill="none" width="11" height="11">
-                <path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.4" />
-              </svg>
-            </a>
+            <div class="timeline-cta-actions-row">
+              <a class="cta-btn secondary" href="skills.html" data-cursor>
+                <span>View Detailed Skills</span>
+                <svg viewBox="0 0 14 14" fill="none" width="11" height="11">
+                  <path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.4" />
+                </svg>
+              </a>
+              <a class="cta-btn secondary" href="https://github.com/Ayushk212" target="_blank" rel="noreferrer"
+                data-cursor>
+                <span>GitHub</span>
+                <svg viewBox="0 0 14 14" fill="none" width="11" height="11">
+                  <path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.4" />
+                </svg>
+              </a>
+              <a class="cta-btn secondary" href="https://linkedin.com/in/ayush212" target="_blank" rel="noreferrer"
+                data-cursor>
+                <span>LinkedIn</span>
+                <svg viewBox="0 0 14 14" fill="none" width="11" height="11">
+                  <path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.4" />
+                </svg>
+              </a>
+            </div>
           </div>
         </div>
       </div>
