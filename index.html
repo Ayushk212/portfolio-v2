@@ -1615,6 +1615,10 @@
       opacity: 1;
     }
 
+    .bento-span-6 {
+      grid-column: span 6;
+    }
+
     .bento-span-4 {
       grid-column: span 4;
     }
@@ -1677,6 +1681,19 @@
       line-height: 1.6;
       color: #a4b0a8;
       margin: 0;
+    }
+
+    .bento-content a {
+      color: var(--bone);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: rgba(224, 35, 28, 0.4);
+      transition: color .2s, text-decoration-color .2s;
+    }
+
+    .bento-content a:hover {
+      color: var(--vermilion);
+      text-decoration-color: var(--vermilion);
     }
 
     .bento-tags {
@@ -2211,6 +2228,7 @@
         grid-template-columns: 1fr;
       }
 
+      .bento-span-6,
       .bento-span-4,
       .bento-span-3,
       .bento-span-2 {
@@ -3716,7 +3734,7 @@
           </div>
           <div class="chip" data-chip="2" data-rv="up" data-cursor><span class="num">03</span>
             <span class="tx"><b>Featured Projects</b>
-              <p>RPA Terminal (AIR 7), NyayaMitra, KaamPay &amp; DataFlow AI.</p>
+              <p>Nyaay AI (GDG Winner), RPA Terminal (AIR 7), KaamPay &amp; DataFlow AI.</p>
             </span>
           </div>
           <div class="chip" data-chip="3" data-rv="up" data-cursor><span class="num">04</span>
@@ -3787,7 +3805,7 @@
       <div class="gate-stats" data-rv="up">
         <div><b>MNNIT</b><span>Allahabad CSE '28</span></div>
         <div><b>800+</b><span>DSA Problems Solved</span></div>
-        <div><b>AIR 7</b><span>Frontend Battle 3.0 (6.5k+)</span></div>
+        <div><b>Winner</b><span>GDG IIITA Hackathon</span></div>
         <div><b>Top 10</b><span>Fin-O-Hack (Paytm)</span></div>
       </div>
     </section>
@@ -3905,12 +3923,11 @@
         </div>
         <div class="les" data-les="1" data-cursor>
           <span class="k">02</span>
-          <h3>NyayaMitra<em class="jp">AI Legal Assistant</em></h3>
-          <p>Multi-agent RAG pipeline (Retriever → Reasoner → Formatter) over Supreme Court &amp; High Court judgments
-            with MongoDB citation pipelines and multi-provider LLM fallbacks (Groq, OpenRouter, Ollama).</p>
+          <h3>Nyaay AI<em class="jp">AI Legal Assistant</em></h3>
+          <p>Winner (1st Position) at OOSC × GDG IIITA Hackathon. Multi-agent RAG pipeline (Retriever → Reasoner → Formatter) over Supreme Court &amp; High Court judgments with MongoDB citation pipelines and multi-provider LLM fallbacks.</p>
           <div class="les-foot">
             <span class="t">Python / FastAPI / MongoDB / RAG</span>
-            <a href="https://oosc-4-0-ai-slayers-gamma.vercel.app" target="_blank" rel="noopener noreferrer"
+            <a href="https://nyaay-ai-ny.vercel.app" target="_blank" rel="noopener noreferrer"
               class="les-live-btn" data-cursor onclick="event.stopPropagation()">
               <span>Live Site</span>
               <svg viewBox="0 0 12 12" fill="none">
@@ -3982,9 +3999,9 @@
                   <path d="M2.5 7.5L7.5 2.5M3.75 2.5H7.5V6.25" stroke="currentColor" stroke-width="1.2" />
                 </svg>
               </a>
-              <a href="https://nyaya-mitra-one.vercel.app/" target="_blank" rel="noopener noreferrer"
+              <a href="https://nyaay-ai-ny.vercel.app/" target="_blank" rel="noopener noreferrer"
                 class="les-tag-btn" data-cursor onclick="event.stopPropagation()">
-                <span>NyayaMitra</span>
+                <span>Nyaay AI</span>
                 <svg viewBox="0 0 10 10" fill="none" width="8" height="8">
                   <path d="M2.5 7.5L7.5 2.5M3.75 2.5H7.5V6.25" stroke="currentColor" stroke-width="1.2" />
                 </svg>
@@ -4039,8 +4056,28 @@
         </div>
 
         <div class="bento-grid" data-rv="up">
-          <!-- 1. Frontend Battle 3.0 (Hero Bento Card - Span 4) -->
-          <div class="bento-card bento-span-4">
+          <!-- 1. OOSC × GDG IIITA Hackathon (Span 3) -->
+          <div class="bento-card bento-span-3">
+            <div class="bento-top">
+              <span class="bento-badge">Hackathon Winner · 1st Place</span>
+              <div class="bento-metric">#1</div>
+            </div>
+            <div class="bento-content">
+              <h4>OOSC × GDG IIITA Hackathon — 1st Position</h4>
+              <div class="bento-inst">GDG IIIT Allahabad × OOSC · 1st Place Winner</div>
+              <p>Built Nyaay AI (<a href="https://nyaay-ai-ny.vercel.app" target="_blank" rel="noopener noreferrer" data-cursor>nyaay-ai-ny.vercel.app</a>), an AI legal intelligence platform that dominated the hackathon across all evaluation parameters — frontend design, backend architecture, presentation, and technical Q&amp;A.</p>
+            </div>
+            <div class="bento-tags">
+              <span>GDG IIIT Allahabad</span>
+              <span>1st Position</span>
+              <span>Nyaay AI</span>
+              <span>Legal Tech AI</span>
+              <span>Full-Stack RAG</span>
+            </div>
+          </div>
+
+          <!-- 2. Frontend Battle 3.0 (Span 3) -->
+          <div class="bento-card bento-span-3">
             <div class="bento-top">
               <span class="bento-badge">National Finalist · AIR 7</span>
               <div class="bento-metric">#7</div>
@@ -4048,8 +4085,7 @@
             <div class="bento-content">
               <h4>Frontend Battle 3.0 — National Rank 7</h4>
               <div class="bento-inst">IIT Bhubaneswar · AIR 7 of ~6,500 candidates nationally</div>
-              <p>Engineered RPA Terminal, an interactive terminal UI with custom command parser, dynamic command
-                execution, and WebGL ambient background shaders.</p>
+              <p>Engineered RPA Terminal, an interactive terminal UI with custom command parser, dynamic command execution, and WebGL ambient background shaders.</p>
             </div>
             <div class="bento-tags">
               <span>IIT Bhubaneswar</span>
@@ -4059,8 +4095,8 @@
             </div>
           </div>
 
-          <!-- 2. Fin-O-Hack (Span 2) -->
-          <div class="bento-card bento-span-2">
+          <!-- 3. Fin-O-Hack (Span 3) -->
+          <div class="bento-card bento-span-3">
             <div class="bento-top">
               <span class="bento-badge">Hackathon Finalist</span>
               <div class="bento-metric">Top 10</div>
@@ -4068,37 +4104,37 @@
             <div class="bento-content">
               <h4>Fin-O-Hack (Paytm × DTU)</h4>
               <div class="bento-inst">Paytm × ASSETS DTU · Top 10 of 500+ teams</div>
-              <p>Built KaamPay, an automated micro-payroll and wage escrow platform for India's unorganized workforce.
-              </p>
+              <p>Built KaamPay, an automated micro-payroll and wage escrow platform for India's unorganized workforce with biometric auth and transaction escrow pipelines.</p>
             </div>
             <div class="bento-tags">
               <span>Paytm × DTU</span>
               <span>KaamPay</span>
               <span>FinTech</span>
+              <span>Escrow</span>
             </div>
           </div>
 
-          <!-- 3. CodeChef Starters 204 (Span 2) -->
-          <div class="bento-card bento-span-2">
+          <!-- 4. Google × Kaggle AI Agents Capstone (Span 3) -->
+          <div class="bento-card bento-span-3">
             <div class="bento-top">
-              <span class="bento-badge">Competitive Programming</span>
-              <div class="bento-metric">AIR 563</div>
+              <span class="bento-badge">Google × Kaggle Certified</span>
+              <div class="bento-metric">Capstone</div>
             </div>
             <div class="bento-content">
-              <h4>CodeChef Starters 204</h4>
-              <div class="bento-inst">Global Competitive Programming Rating Rank</div>
-              <p>High-percentile algorithmic performance solving complex mathematical, greedy, and dynamic programming
-                challenges.</p>
+              <h4>Google × Kaggle AI Agents</h4>
+              <div class="bento-inst">Certified in 5-Day Intensive Track · Multi-Agent Systems</div>
+              <p>Shipped StudyBuddy, an autonomous 4-agent academic scheduler leveraging Gemini API, prompt grounding, and agentic orchestration pipelines.</p>
             </div>
             <div class="bento-tags">
-              <span>CodeChef</span>
-              <span>Algorithms</span>
-              <span>AIR 563</span>
+              <span>Google Cloud</span>
+              <span>Multi-Agent</span>
+              <span>Gemini API</span>
+              <span>Kaggle</span>
             </div>
           </div>
 
-          <!-- 4. DSA Problems Solved (Span 2) -->
-          <div class="bento-card bento-span-2">
+          <!-- 5. DSA Problems Solved (Span 3) -->
+          <div class="bento-card bento-span-3">
             <div class="bento-top">
               <span class="bento-badge">Problem Solving</span>
               <div class="bento-metric">800+</div>
@@ -4106,31 +4142,32 @@
             <div class="bento-content">
               <h4>DSA Problems Solved</h4>
               <div class="bento-inst">LeetCode, Codeforces &amp; CodeChef</div>
-              <p>Mastery across Graphs, Trees, Dynamic Programming, Segment Trees, and Advanced Data Structures.</p>
+              <p>Mastery across Graphs, Trees, Dynamic Programming, Segment Trees, and Advanced Data Structures with 800+ algorithmic problems solved.</p>
             </div>
             <div class="bento-tags">
               <span>LeetCode</span>
               <span>Codeforces</span>
               <span>C++</span>
+              <span>Algorithms</span>
             </div>
           </div>
 
-          <!-- 5. Google × Kaggle AI Agents Capstone (Span 2) -->
-          <div class="bento-card bento-span-2">
+          <!-- 6. CodeChef Starters 204 (Span 3) -->
+          <div class="bento-card bento-span-3">
             <div class="bento-top">
-              <span class="bento-badge">Google × Kaggle Certified</span>
-              <div class="bento-metric">Capstone</div>
+              <span class="bento-badge">Competitive Programming</span>
+              <div class="bento-metric">AIR 563</div>
             </div>
             <div class="bento-content">
-              <h4>Google × Kaggle AI Agents</h4>
-              <div class="bento-inst">Certified in 5-Day Intensive Track</div>
-              <p>Shipped StudyBuddy, an autonomous 4-agent academic scheduler leveraging Gemini API and agentic
-                orchestration.</p>
+              <h4>CodeChef Starters 204</h4>
+              <div class="bento-inst">Global Competitive Programming Rating Rank</div>
+              <p>High-percentile algorithmic performance solving complex mathematical, greedy, and dynamic programming challenges under live contest constraints.</p>
             </div>
             <div class="bento-tags">
-              <span>Google Cloud</span>
-              <span>Multi-Agent</span>
-              <span>Gemini API</span>
+              <span>CodeChef</span>
+              <span>Contest Rank</span>
+              <span>AIR 563</span>
+              <span>DP &amp; Greedy</span>
             </div>
           </div>
         </div>
